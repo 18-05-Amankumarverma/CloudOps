@@ -1,0 +1,9 @@
+
+{
+  "crons": [
+    {
+      "path": "/api/health-check/run",
+      "schedule": "*/5 * * * *"
+    }
+  ]
+}
